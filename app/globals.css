@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b0f14;
+  --surface: #11161d;
+  --surface-2: #161d26;
+  --border: #232b36;
+  --foreground: #e7edf3;
+  --muted: #8a97a6;
+  --accent: #4fd1c5;
+  --accent-soft: #234a47;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(79, 209, 197, 0.12), transparent),
+    linear-gradient(to bottom, transparent, rgba(79, 209, 197, 0.02));
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--foreground);
+}
+
+.text-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
