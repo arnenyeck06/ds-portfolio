@@ -6,7 +6,7 @@ export type Project = {
   highlights: string[];
   tech: string[];
   category: "AI / RAG" | "ML & Streaming" | "Data Engineering" | "Statistics & Forecasting";
-  status: "Shipped" | "In Progress";
+  status: "Complete" | "Incomplete";
   repo: string;
   featured?: boolean;
 };
@@ -26,7 +26,7 @@ export const projects: Project[] = [
     ],
     tech: ["Python", "FastAPI", "Streamlit", "pgvector", "Prefect", "Docker", "Grafana", "Claude"],
     category: "AI / RAG",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/earnings-intelligence",
     featured: true,
   },
@@ -44,7 +44,7 @@ export const projects: Project[] = [
     ],
     tech: ["Python", "Kafka", "Redis", "LightGBM", "FastAPI", "React", "Docker"],
     category: "ML & Streaming",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/F1-Real-Time-Win-Probability-Pipeline",
     featured: true,
   },
@@ -62,7 +62,7 @@ export const projects: Project[] = [
     ],
     tech: ["Apache Spark", "XGBoost", "Kafka", "Cassandra", "PostgreSQL", "Streamlit", "Docker"],
     category: "ML & Streaming",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/CLV-Data-Platform_keystone_data",
     featured: true,
   },
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     ],
     tech: ["Databricks", "PySpark", "SQL", "Delta Lake", "Unity Catalog"],
     category: "Data Engineering",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/Databrickrepo",
   },
   {
@@ -95,7 +95,7 @@ export const projects: Project[] = [
     ],
     tech: ["SQL", "ETL", "Data Modeling", "Star Schema"],
     category: "Data Engineering",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/Datawarehouse_project",
   },
   {
@@ -110,7 +110,7 @@ export const projects: Project[] = [
     ],
     tech: ["Python", "ARIMA", "Time Series", "pandas"],
     category: "Statistics & Forecasting",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/COVID-ARIMA-model",
   },
   {
@@ -125,7 +125,7 @@ export const projects: Project[] = [
     ],
     tech: ["R", "Statistical Inference", "Classification", "Healthcare Analytics"],
     category: "Statistics & Forecasting",
-    status: "Shipped",
+    status: "Complete",
     repo: "https://github.com/arnenyeck06/Statistical-Inference-Package",
   },
   {
@@ -140,7 +140,7 @@ export const projects: Project[] = [
     ],
     tech: ["Python", "pandas", "Jupyter"],
     category: "Statistics & Forecasting",
-    status: "In Progress",
+    status: "Incomplete",
     repo: "https://github.com/arnenyeck06/NBA-Intelligence-Platform",
   },
 ];
